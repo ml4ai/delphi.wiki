@@ -32,5 +32,5 @@ The JSON file has the following fields:
                with the PRAiSE-WM systems). `polyfit` has the following properties:
      - `degree`: The degree of the polynomial that is fit (default = 7)
      - `coefficients`: A list of real-valued coefficients of the polynomial fit, ordered from low to high.
-  - `InfluenceStatements`: A list of INDRA statements serialized in JSON form (see 
-                           [here](https://indra.readthedocs.io/en/latest/modules/statements.html#json-serialization-of-indra-statements) for more details.
+  - `InfluenceStatements`: A list of INDRA statements that correspond to the edge, serialized in JSON form (see 
+                           [here](https://indra.readthedocs.io/en/latest/modules/statements.html#json-serialization-of-indra-statements) for more details. The InfluenceStatements contain the provenance information.
